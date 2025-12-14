@@ -1,0 +1,16 @@
+{
+    "name": "artem4ikgaming/lab14-forms",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Lab14Forms\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "artem4ikgaming",
+            "email": "artem4ikgaming@gmail.com"
+        }
+    ],
+    "require": {}
+}
