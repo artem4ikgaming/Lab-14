@@ -12,5 +12,7 @@
             "email": "artem4ikgaming@gmail.com"
         }
     ],
-    "require": {}
+    "require": {
+        "respect/validation": "^2.4"
+    }
 }
